@@ -1,0 +1,106 @@
+.playlist-page {
+  padding: 20px;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  min-height: 100vh;
+}
+
+.playlist-page h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1db954;
+}
+
+.playlist-page input[type="text"] {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 200px;
+  background-color: #222;
+  color: #fff;
+}
+
+.playlist-page button {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  background-color: #1db954;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.playlist-page button:hover {
+  background-color: #1ed760;
+}
+
+.playlist-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.playlist-card {
+  background-color: #222;
+  padding: 15px;
+  border-radius: 12px;
+  width: 220px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.playlist-card:hover {
+  transform: translateY(-5px);
+  background-color: #1a1a1a;
+}
+
+.playlist-card h3 {
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.playlist-card h3.active {
+  color: #1db954;
+}
+
+.playlist-card h4 {
+  font-size: 14px;
+  margin: 10px 0 5px 0;
+  color: #ccc;
+}
+
+.playlist-card ul {
+  list-style: none;
+  padding-left: 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.playlist-card ul li {
+  font-size: 14px;
+  padding: 5px 0;
+  cursor: pointer;
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.playlist-card ul li:hover {
+  color: #1db954;
+}
+
+.playlist-card ul li.current {
+  color: #1db954;
+  font-weight: bold;
+}
+
+.no-playlists {
+  font-size: 16px;
+  color: #888;
+  margin-top: 20px;
+}

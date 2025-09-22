@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+backend-sql/node_modules/
+
+# Environment files
+.env
+frontend/.env
+backend-sql/.env
+
+# Build outputs
+frontend/dist/

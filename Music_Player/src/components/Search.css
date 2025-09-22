@@ -1,0 +1,81 @@
+.search-page {
+  padding: 20px;
+  color: #fff;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  background: #222;
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+/* Container for song cards */
+.search-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Song card style */
+.song-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #222;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: calc(50% - 10px); /* 2 cards per row */
+  transition: background 0.2s;
+}
+
+.song-card:hover {
+  background: #1db954;
+}
+
+.song-card.active {
+  background: #1db954;
+}
+
+.song-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+}
+
+.song-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.song-info strong {
+  font-size: 14px;
+}
+
+.song-info span {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.no-results {
+  color: #888;
+  margin-top: 20px;
+}
+
+/* Responsive: single column on small screens */
+@media (max-width: 600px) {
+  .song-card {
+    width: 100%;
+  }
+}
